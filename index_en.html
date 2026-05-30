@@ -3,100 +3,142 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FerryList - Technical Support & Official Website</title>
+    <title>FerryList - Official Website</title>
     <style>
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
             line-height: 1.6;
-            color: #333;
+            color: #e0e0e0;
             max-width: 800px;
             margin: 0 auto;
             padding: 40px 20px;
-            background-color: #fafafa;
+            background: linear-gradient(180deg, #0d0d0d 0%, #151515 100%);
+            min-height: 90vh;
         }
         .container {
-            background-color: #ffffff;
-            padding: 40px;
-            border-radius: 12px;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            background-color: #1a1a1a;
+            padding: 48px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
             text-align: center;
         }
+        .logo-wrapper {
+            margin-bottom: 8px;
+        }
         .logo {
-            font-size: 32px;
-            font-weight: 700;
-            color: #111;
-            margin-bottom: 5px;
+            font-size: 36px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #ffffff 0%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
             letter-spacing: -1px;
+            display: inline-block;
         }
         .tagline {
-            font-size: 16px;
-            color: #666;
-            margin-bottom: 30px;
+            font-size: 15px;
+            color: #8a8a8f;
+            margin-top: 8px;
+            margin-bottom: 40px;
+            font-weight: 300;
+            letter-spacing: 2px;
+            text-transform: uppercase;
         }
         .section {
             text-align: left;
-            margin: 40px 0;
-            border-top: 1px solid #eaeaea;
+            margin: 35px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
             padding-top: 30px;
         }
         h2 {
-            font-size: 20px;
-            color: #222;
-            margin-bottom: 15px;
+            font-size: 18px;
+            color: #ffffff;
+            margin-bottom: 16px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
         }
         p {
-            font-size: 15px;
-            color: #444;
+            font-size: 14px;
+            color: #a1a1a6;
+            font-weight: 300;
         }
-        .support-box {
-            background-color: #f9f9f9;
-            border: 1px dashed #ccc;
-            border-radius: 8px;
-            padding: 20px;
-            margin-top: 20px;
+        
+        /* FAQ Card Layout */
+        .faq-item {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            border-radius: 12px;
+            padding: 18px 24px;
+            margin-bottom: 14px;
         }
-        .email-link {
-            font-size: 18px;
-            color: #111;
-            font-weight: bold;
-            text-decoration: none;
-            border-bottom: 2px solid #111;
+        .faq-question {
+            font-weight: 500;
+            color: #f5f5f7;
+            font-size: 14px;
+            margin-bottom: 6px;
         }
-        .email-link:hover {
-            color: #666;
-            border-color: #666;
+        .faq-answer {
+            color: #8e8e93;
+            font-size: 13px;
+            margin: 0;
+            font-weight: 300;
         }
+
         .links-grid {
             display: flex;
             justify-content: center;
-            gap: 20px;
-            margin-top: 20px;
+            gap: 16px;
+            margin-top: 24px;
         }
         .btn-link {
             display: inline-block;
-            padding: 10px 20px;
-            background-color: #111;
-            color: #fff;
+            padding: 10px 24px;
+            background-color: rgba(255, 255, 255, 0.06);
+            color: #ffffff;
             text-decoration: none;
-            border-radius: 20px;
-            font-size: 14px;
-            transition: background-color 0.2s;
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 500;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.2s ease;
         }
         .btn-link:hover {
-            background-color: #444;
+            background-color: #ffffff;
+            color: #000000;
+            border-color: #ffffff;
+            transform: translateY(-1px);
         }
         .lang-switch {
             text-align: right;
             margin-bottom: 20px;
         }
         .lang-switch a {
-            font-size: 13px;
-            color: #555;
+            font-size: 12px;
+            color: #8e8e93;
             text-decoration: none;
-            border: 1px solid #ccc;
-            padding: 4px 12px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 4px 14px;
             border-radius: 15px;
-            background-color: #f9f9f9;
+            background-color: rgba(255, 255, 255, 0.03);
+            transition: all 0.2s ease;
+        }
+        .lang-switch a:hover {
+            color: #ffffff;
+            border-color: rgba(255, 255, 255, 0.4);
+        }
+        
+        /* App Store Required Low-key Contact Block */
+        .bottom-support-info {
+            margin-top: 50px;
+            font-size: 11px;
+            color: #55555a;
+            border-top: 1px solid rgba(255, 255, 255, 0.03);
+            padding-top: 20px;
+        }
+        .bottom-support-info a {
+            color: #66666c;
+            text-decoration: none;
+            border-bottom: 1px dashed #444;
         }
     </style>
 </head>
@@ -104,42 +146,53 @@
     <div class="container">
         <!-- Language Switch -->
         <div class="lang-switch">
-            <a href="index_zh.html">中文支持页面</a>
+            <a href="index_zh.html">中文</a>
         </div>
 
-        <div class="logo">FerryList Support</div>
-        <div class="tagline">Secure Local Wishlist & Vault Insurance Box</div>
+        <div class="logo-wrapper">
+            <div class="logo">FerryList</div>
+        </div>
+        <div class="tagline">Offline Personal Vault & Legacy Box</div>
 
-        <!-- About Section -->
+        <!-- Privacy Section -->
         <div class="section">
-            <h2>About FerryList</h2>
-            <p>FerryList is a local-first, offline-only encryption utility designed for archiving asset records, managing personal wishlists, and generating secure legacy messages.
-            We do not operate any backend cloud servers. All of your assets and media attachments are saved securely and exclusively on your local device. Your privacy is yours alone.</p>
+            <h2>Local Privacy & Security Policy</h2>
+            <p>FerryList is a privacy-first wishlist and vault manager designed with offline architecture. We firmly believe that "zero server upload is the ultimate data security." The app runs 100% locally. Your memories, asset files, and media attachments are instantly encrypted (AES-256) and saved exclusively inside your device's sandbox. It is entirely shielded from external interceptors.</p>
         </div>
 
-        <!-- Support Section -->
+        <!-- FAQ Section -->
         <div class="section">
-            <h2>Technical Support & Feedback</h2>
-            <p>If you encounter any issues while using FerryList (e.g., forgetting your passcode, file backup/restore errors, or having feature requests), please contact our support team. We are glad to help you:</p>
-            <div class="support-box">
-                <p style="margin-top: 0; font-size: 14px; color: #666;">Support Contact Email</p>
-                <a href="mailto:support@ferrylist.com" class="email-link">support@ferrylist.com</a>
-                <p style="margin-bottom: 0; font-size: 13px; color: #888; margin-top: 10px;">(Tip: Please describe your issue in detail, and attach screenshots if applicable to help us troubleshoot faster.)</p>
+            <h2>Frequently Asked Questions (FAQ)</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">Q: If I forget my decryption PIN or memory key, can you recover it for me?</div>
+                <p class="faq-answer">A: No. Because FerryList operates entirely offline without backend servers, we do not have access to, nor control over, your encryption keys. The keys are the only tools to decrypt your local vault. Please store them somewhere safe and secure.</p>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Q: How do I back up my local data or migrate to another device?</div>
+                <p class="faq-answer">A: You can choose "Export Backup" in Settings to generate a <code>.ferry</code> encrypted archive. You can copy this file locally or send it to another device, and restore it securely using the original backup passcode.</p>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Q: Does the App require an internet connection? Will it upload data?</div>
+                <p class="faq-answer">A: No internet required. FerryList is designed as a standalone, offline-only system, preventing data leakage caused by cloud storage vulnerabilities or network sniffing.</p>
             </div>
         </div>
 
-        <!-- Related Legal Links -->
-        <div class="section">
-            <h2>Legal Agreements</h2>
-            <p>By using FerryList, you agree to our Terms of Service and Privacy Policy. Click below to read:</p>
+        <!-- Document Links -->
+        <div class="section" style="text-align: center;">
+            <h2>Legal Information</h2>
             <div class="links-grid">
                 <a href="privacy_policy_en.html" class="btn-link">Privacy Policy</a>
                 <a href="terms_of_service_en.html" class="btn-link">Terms of Service</a>
             </div>
         </div>
 
-        <div style="margin-top: 50px; font-size: 12px; color: #aaa;">
-            © 2026 FerryList Team. All rights reserved.
+        <!-- Low-key Support Footer (Required for Apple's Metadata Compliance) -->
+        <div class="bottom-support-info">
+            <p>© 2026 FerryList Team. All rights reserved.</p>
+            <p>Since the application is fully local and offline, for queries regarding encryption mechanisms or license disclosures, you can contact us at <a href="mailto:support@ferrylist.com">support@ferrylist.com</a>.</p>
         </div>
     </div>
 </body>
