@@ -127,18 +127,21 @@
             border-color: rgba(255, 255, 255, 0.4);
         }
         
-        /* App Store Required Low-key Contact Block */
-        .bottom-support-info {
+        .footer-info {
             margin-top: 50px;
             font-size: 11px;
             color: #55555a;
             border-top: 1px solid rgba(255, 255, 255, 0.03);
             padding-top: 20px;
         }
-        .bottom-support-info a {
+        .footer-info a {
             color: #66666c;
             text-decoration: none;
             border-bottom: 1px dashed #444;
+            transition: color 0.2s ease;
+        }
+        .footer-info a:hover {
+            color: #8e8e93;
         }
     </style>
 </head>
@@ -189,10 +192,9 @@
             </div>
         </div>
 
-        <!-- Low-key Support Footer (Required for Apple's Metadata Compliance) -->
-        <div class="bottom-support-info">
-            <p>© 2026 FerryList Team. All rights reserved.</p>
-            <p>Since the application is fully local and offline, for queries regarding encryption mechanisms or license disclosures, you can contact us at <a href="mailto:support@ferrylist.com">support@ferrylist.com</a>.</p>
+        <!-- Footer Copyright Area (with low-key email contact) -->
+        <div class="footer-info">
+            <p>© 2026 FerryList Team. All rights reserved. For queries regarding licensing, contact <a href="mailto:afcmnz@126.com">afcmnz@126.com</a></p>
         </div>
     </div>
 </body>

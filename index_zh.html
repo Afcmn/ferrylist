@@ -127,18 +127,21 @@
             border-color: rgba(255, 255, 255, 0.4);
         }
         
-        /* 苹果审核所需的超低调邮箱放置区 */
-        .bottom-support-info {
+        .footer-info {
             margin-top: 50px;
             font-size: 11px;
             color: #55555a;
             border-top: 1px solid rgba(255, 255, 255, 0.03);
             padding-top: 20px;
         }
-        .bottom-support-info a {
+        .footer-info a {
             color: #66666c;
             text-decoration: none;
             border-bottom: 1px dashed #444;
+            transition: color 0.2s ease;
+        }
+        .footer-info a:hover {
+            color: #8e8e93;
         }
     </style>
 </head>
@@ -165,8 +168,8 @@
             <h2>常见本地化问题（FAQ）</h2>
             
             <div class="faq-item">
-                <div class="faq-question">Q: 如果我忘记了解密 PIN 码或安全密钥，可以帮我重置或找回吗？</div>
-                <p class="faq-answer">答：无法找回。由于应用完全本地运行，不设立任何云端服务器，我们无法获取、亦无法控制或接触您的数据。密码是解密的唯一钥匙，请务必将其记在绝对安全的地方。</p>
+                <div class="faq-question">Q: 如果我忘记了解密 PIN 码或安全密钥，可以重置或找回吗？</div>
+                <p class="faq-answer">答：无法找回。由于应用完全本地运行，不设立任何云端服务器，我们无法获取、亦无法控制 or 接触您的数据。密码是解密的唯一钥匙，请务必将其记在绝对安全的地方。</p>
             </div>
             
             <div class="faq-item">
@@ -189,10 +192,9 @@
             </div>
         </div>
 
-        <!-- 极低调技术支持区 (满足App Store审核规范必填Contact的最低限度) -->
-        <div class="bottom-support-info">
-            <p>© 2026 摆渡清单 (FerryList) 团队。保留所有权利。</p>
-            <p>由于应用完全本地离线，如果您有任何对于离线机制或开源条款的反馈，可通过 <a href="mailto:support@ferrylist.com">support@ferrylist.com</a> 联系我们。</p>
+        <!-- 页脚版权区（加入极低调合规邮箱） -->
+        <div class="footer-info">
+            <p>© 2026 摆渡清单 (FerryList) 团队。保留所有权利。如有许可疑问，请联络 <a href="mailto:afcmnz@126.com">afcmnz@126.com</a></p>
         </div>
     </div>
 </body>
